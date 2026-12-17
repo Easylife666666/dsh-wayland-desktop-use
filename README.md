@@ -85,15 +85,13 @@ need FFmpeg, but the plugin uses FFmpeg for PNG output and previews.
 
 ### 3. Install this bundle
 
-Once the repository is published, install it in the DSH profile used for the
-Wayland session. For example:
+Open **Plugins** > **Add plugin** in the DSH Web UI and add this bundle:
 
-```bash
-dsh plugin --profile web add github:Easylife666666/dsh-wayland-desktop-use
-```
+- for a local checkout, select this directory;
+- for a published copy, use the repository's package specifier.
 
-The profile's plugin switch must have this provider enabled and the X11
-desktop-use provider disabled.
+Use the profile for the Wayland session. After installation, its plugin switch
+must have this provider enabled and the X11 desktop-use provider disabled.
 
 ## Tools
 

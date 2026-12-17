@@ -80,14 +80,14 @@ systemctl --user is-active ydotoold.service
 
 ### 3. 安装本 bundle
 
-仓库发布后，在 Wayland 会话使用的 DSH profile 中安装。例如：
+在 DSH Web UI 里打开 **插件**（Plugins）→ **添加插件**（Add plugin），
+加入这个 bundle：
 
-```bash
-dsh plugin --profile web add github:Easylife666666/dsh-wayland-desktop-use
-```
+- 本地 checkout：选择这个目录；
+- 已发布的仓库：使用对应的仓库包标识符。
 
-profile 的插件开关应当启用本 provider，同时禁用 X11 桌面操作的
-provider。
+使用当前 Wayland 会话对应的 profile。安装后，插件开关里应当启用本
+provider，同时禁用 X11 桌面操作的 provider。
 
 ## 工具
 
