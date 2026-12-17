@@ -30,7 +30,8 @@ provided by the DSH installation and is mounted by this bundle without a
 pinned plugin dependency.
 
 Only one computer-use provider can be enabled in a deployment at a time.
-Therefore, do not enable `dsh-x11-desktop-use` and
+Therefore, do not enable
+[dsh-x11-desktop-use](https://github.com/Easylife666666/dsh-x11-desktop-use) and
 `dsh-wayland-desktop-use` together. Use the plugin switch in the DSH profile
 to enable the provider matching the current session.
 
@@ -38,8 +39,9 @@ to enable the provider matching the current session.
 
 ### 1. Install the screenshot CLI first
 
-Install `drmtap-screenshot` before enabling this plugin, and make sure the
-command is on `PATH`.
+Install the companion
+[`drmtap-screenshot`](https://github.com/Easylife666666/drmtap-screenshot) CLI
+before enabling this plugin, and make sure the command is on `PATH`.
 
 That project's README contains the system setup for:
 

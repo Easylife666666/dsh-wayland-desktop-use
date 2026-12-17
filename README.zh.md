@@ -27,14 +27,17 @@
 DSH 安装包提供，本 bundle 只插入它，不把它钉死为某个版本的插件依赖。
 
 一个部署中同时只能启用一个 computer-use provider。因此不要同时启用
-`dsh-x11-desktop-use` 和 `dsh-wayland-desktop-use`。在当前 DSH profile
-的插件开关里启用与当前会话对应的那一个。
+[dsh-x11-desktop-use](https://github.com/Easylife666666/dsh-x11-desktop-use)
+和 `dsh-wayland-desktop-use`。在当前 DSH profile 的插件开关里启用与当前
+会话对应的那一个。
 
 ## 前置条件
 
 ### 1. 先安装截图 CLI
 
-启用本插件前，先安装 `drmtap-screenshot`，并确保命令在 `PATH` 中。
+启用本插件前，先安装配套的
+[`drmtap-screenshot`](https://github.com/Easylife666666/drmtap-screenshot)
+命令行工具，并确保命令在 `PATH` 中。
 
 该项目的 README 包含以下系统配置：
 
