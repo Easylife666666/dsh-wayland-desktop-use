@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Wayland Desktop Use",
+    "description": "Wayland desktop tools using drmtap-screenshot screenshots and ydotool input, with a bundled Wayland skill."
+  }
+}

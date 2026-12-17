@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Wayland Desktop Use">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#0f172a"/>
+  <rect x="11" y="12" width="42" height="27" rx="3" fill="#e2e8f0"/>
+  <rect x="14" y="15" width="36" height="21" rx="1.5" fill="#0ea5a4"/>
+  <path d="M18 29l4-6 4 6 5-8 5 8 4-5v7H18z" fill="#0f172a" opacity=".86"/>
+  <rect x="25" y="41" width="14" height="4" rx="1" fill="#e2e8f0"/>
+  <rect x="19" y="45" width="26" height="4" rx="2" fill="#e2e8f0"/>
+  <path d="M35.5 33.5l1.4 9.4 2.5-2.4 2.1 4.8 2.2-.9-2.1-4.8 3.5-.5z" fill="#f8fafc" stroke="#0f172a" stroke-width=".8" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,58 @@
+{
+  "name": "@local/wayland-desktop-use",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Wayland-only desktop tools using drmtap-screenshot, ffmpeg, and ydotool with a bundled skill.",
+  "license": "MIT",
+  "author": "Easylife666666",
+  "type": "module",
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "dsh",
+    "wayland",
+    "kde",
+    "computer-use",
+    "desktop-automation",
+    "ydotool",
+    "drmtap"
+  ],
+  "engines": {
+    "node": ">=22",
+    "dsh": "^0.2.1-rc.2 || ^0.3.0-rc.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Easylife666666/dsh-wayland-desktop-use.git"
+  },
+  "homepage": "https://github.com/Easylife666666/dsh-wayland-desktop-use#readme",
+  "bugs": {
+    "url": "https://github.com/Easylife666666/dsh-wayland-desktop-use/issues"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./skill/SKILL.md": "./skill/SKILL.md"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "cordis.patch.yml",
+    "skill/SKILL.md",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

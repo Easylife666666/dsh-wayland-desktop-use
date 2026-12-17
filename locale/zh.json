@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Wayland 桌面操作",
+    "description": "仅在 Wayland 下使用的桌面工具：用 drmtap-screenshot 截图、ydotool 控制键鼠，附带 Wayland 技能。"
+  }
+}
