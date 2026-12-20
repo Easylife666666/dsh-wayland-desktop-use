@@ -1,3 +1,7 @@
+> **⚠️ This plugin has been superseded by [`dsh-linux-desktop-use`](https://github.com/Easylife666666/dsh-linux-desktop-use).**
+>
+> The new plugin is the unified successor and supports Wayland, X11, and TTY consoles with the same DRM capture and ydotool input. Please use the new project for new installations; this repository is no longer the primary development target.
+
 # Wayland Desktop Use
 
 [中文](README.zh.md)

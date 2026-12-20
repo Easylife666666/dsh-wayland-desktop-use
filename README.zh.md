@@ -1,3 +1,7 @@
+> **⚠️ 本插件已迁移到 [`dsh-linux-desktop-use`](https://github.com/Easylife666666/dsh-linux-desktop-use)。**
+>
+> 新项目是统一的后续版本，支持 Wayland、X11 和 TTY 控制台，沿用 DRM 截图和 ydotool 输入。请在新项目中安装和使用；本仓库不再作为主要开发版本。
+
 # Wayland 桌面操作
 
 [English](README.md)
